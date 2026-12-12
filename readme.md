@@ -96,8 +96,12 @@ The current kanban of the project is shown below.
 они остаются выгруженными до выбора. У каждой страницы отдельный постоянный профиль.
 Удаление страницы сохраняет данные её профиля на диске.
 Список хранится в `%LOCALAPPDATA%/ShiShiGa/services.json`.
-Существующие настройки прежней версии импортируются автоматически; существующий
-каталог `ShiShiga-Workspace/profiles` продолжает использоваться, если он уже есть.
+Существующие настройки прежней версии импортируются автоматически.
+Профили хранятся в `%LOCALAPPDATA%/ShiShiGa/profiles`.
+При обновлении старой версии закройте приложение и перенесите папку `profiles`
+из `%LOCALAPPDATA%/ShiShiga-Workspace` в `%LOCALAPPDATA%/ShiShiGa`
+перед запуском новой версии. Если целевая папка уже существует, сохраните обе копии
+и не перезаписывайте данные профилей.
 
 Use **+ → Add service page...** to enter a name and a full HTTP(S) URL.
 Use **+ → Manage service pages...** to edit, open or remove saved pages.

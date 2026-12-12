@@ -53,9 +53,6 @@ QList<ManagedProfileInfo> ProfileManager::registeredProfiles() const
 QString ProfileManager::profilesRoot() const
 {
     const QString localAppData = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation);
-    const QString legacy = QDir(localAppData).filePath(QStringLiteral("ShiShiga-Workspace/profiles"));
-    if (QDir(legacy).exists())
-        return legacy;
     return QDir(localAppData).filePath(QStringLiteral("ShiShiGa/profiles"));
 }
 
